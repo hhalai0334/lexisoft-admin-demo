@@ -1,0 +1,560 @@
+LEXIS LOFT LIBRARY
+ADMIN DASHBOARD UI/UX SPECIFICATION FOR CLAUDE DESIGN
+
+Purpose:
+Use this document as the standalone input for Claude Design or any UI/UX generation model to create the Admin Dashboard design for Lexis Loft Library.
+
+================================================================================
+1. PRODUCT OVERVIEW
+================================================================================
+
+The Lexis Loft Library Admin Dashboard is the internal management platform for library staff and administrators. It allows staff to manage the book catalogue, inventory, digital availability, sales orders, refunds, users, roles, analytics, homepage banners, featured books, blog/news content, reports, and activity logs.
+
+================================================================================
+2. ADMIN USERS
+================================================================================
+
+Admin:
+- Manages platform-wide settings, users, reports, content, orders, and catalogue.
+
+Library Staff:
+- Manages books, availability, lending, holds, inventory, and patron activity.
+
+Content Manager:
+- Manages homepage banners, featured books, and blog/news content.
+
+Finance / Order Staff:
+- Manages orders, payments, refunds, invoices, and sales reports.
+
+================================================================================
+3. DESIGN GOALS
+================================================================================
+
+- Make admin workflows fast and efficient.
+- Prioritize searchable tables, filters, bulk actions, and clear statuses.
+- Provide real-time visibility into catalogue, sales, and borrowing activity.
+- Support role-based access and permission-based UI.
+- Make large catalogue management easy for 65,000+ books.
+- Support reporting exports in PDF and Excel.
+
+================================================================================
+4. VISUAL DESIGN DIRECTION
+================================================================================
+
+Style:
+- Professional, clean, dense but readable, productivity-focused.
+
+Layout:
+- Persistent left sidebar.
+- Top bar with search, notifications, profile.
+- Main content workspace.
+- Cards for KPIs.
+- Tables for operational data.
+- Drawers/modals for details and quick actions.
+
+Colors:
+- Navy sidebar.
+- White main workspace.
+- Light gray backgrounds.
+- Status colors for availability, order status, user status, and inventory.
+
+================================================================================
+5. ADMIN DASHBOARD INFORMATION ARCHITECTURE
+================================================================================
+
+Sidebar navigation:
+- Dashboard.
+- Catalogue.
+- Inventory.
+- Lending & Holds.
+- Orders.
+- Patrons.
+- Reviews.
+- Content Management.
+- Reports & Analytics.
+- Notifications.
+- Settings.
+- Activity Logs.
+
+================================================================================
+6. CORE COMPONENTS
+================================================================================
+
+Data Tables:
+- Search.
+- Filters.
+- Sort.
+- Pagination.
+- Bulk select.
+- Row actions.
+- Export.
+- Column visibility.
+
+Status Badges:
+- Published.
+- Draft.
+- Archived.
+- Available.
+- Unavailable.
+- On Hold.
+- Paid.
+- Refunded.
+- Cancelled.
+- Fulfilled.
+- Banned.
+- Active.
+
+Forms:
+- Default state.
+- Focus state.
+- Error state.
+- Disabled state.
+- Saving state.
+- Success state.
+
+Modals:
+- Delete confirmation.
+- Refund confirmation.
+- Archive confirmation.
+- Role change confirmation.
+
+Drawers:
+- Order details.
+- Patron details.
+- Book details.
+- Quick edits.
+
+================================================================================
+7. SCREEN-BY-SCREEN SPECIFICATION
+================================================================================
+
+7.1 Admin Login
+Purpose:
+Allow authorized admin and staff users to access the dashboard.
+
+Components:
+- Email.
+- Password.
+- 2FA field if enabled.
+- Forgot password.
+- Login button.
+
+Error state:
+Access denied. Please check your credentials or permissions.
+
+7.2 Dashboard Home
+Purpose:
+Provide an operational snapshot of the platform.
+
+KPI cards:
+- Total books.
+- Active patrons.
+- Active loans.
+- Holds.
+- Sales revenue.
+- Orders today.
+- Borrowing trends.
+- Catalogue statistics.
+
+Charts:
+- Sales revenue over time.
+- Borrowing trends.
+- Top books.
+- New registrations.
+- Inventory availability.
+
+Primary actions:
+- Add Book.
+- Import Books.
+- View Orders.
+- Generate Report.
+
+7.3 Catalogue Management
+Purpose:
+Manage all book records.
+
+Layout:
+- Page title.
+- Add Book button.
+- Bulk Import button.
+- Search bar.
+- Filters.
+- Book table.
+- Bulk actions.
+
+Table columns:
+- Cover.
+- Title.
+- Author.
+- ISBN.
+- Genre.
+- Language.
+- Format.
+- Availability.
+- Stock.
+- Status.
+- Last updated.
+- Actions.
+
+Actions:
+- View.
+- Edit.
+- Archive.
+- Duplicate.
+- Manage availability.
+
+7.4 Add / Edit Book
+Purpose:
+Create or update a book record.
+
+Form sections:
+- Basic information.
+- Metadata.
+- Author details.
+- Formats.
+- Availability.
+- Pricing.
+- Digital lending.
+- Shipping/inventory.
+- Media uploads.
+- SEO/details if applicable.
+
+Required fields:
+- Title.
+- Author.
+- ISBN.
+- Genre.
+- Language.
+- Format.
+- Availability.
+- Status.
+
+CTAs:
+- Save Draft.
+- Publish.
+- Cancel.
+
+7.5 Bulk Import Books
+Purpose:
+Allow CSV/Excel import.
+
+Layout:
+- Upload area.
+- Template download.
+- Field mapping.
+- Validation results.
+- Import summary.
+
+States:
+- Uploading.
+- Validating.
+- Errors found.
+- Ready to import.
+- Import successful.
+
+7.6 Inventory Management
+Purpose:
+Manage physical and digital stock.
+
+Data:
+- Book.
+- Physical stock.
+- Digital stock.
+- Lending availability.
+- Purchase availability.
+- Reserved count.
+- Waitlist count.
+
+Filters:
+- Format.
+- Availability.
+- Low stock.
+- Digital only.
+- Physical only.
+
+7.7 Lending & Holds
+Purpose:
+Manage borrowing, active loans, holds, and waitlists.
+
+Tabs:
+- Active Loans.
+- Holds.
+- Waitlist.
+- Due Soon.
+- Overdue.
+- History.
+
+Data:
+- Patron.
+- Book.
+- Loan date.
+- Due date.
+- Status.
+- Format.
+- Actions.
+
+Actions:
+- Renew.
+- Cancel hold.
+- View patron.
+- View book.
+
+7.8 Orders
+Purpose:
+Manage book sales and refunds.
+
+Table columns:
+- Order ID.
+- Customer.
+- Date.
+- Amount.
+- Currency.
+- Payment method.
+- Status.
+- Fulfillment status.
+- Actions.
+
+Actions:
+- View details.
+- Fulfill.
+- Refund.
+- Cancel.
+- Download invoice.
+
+7.9 Order Detail Drawer
+Sections:
+- Customer details.
+- Order summary.
+- Payment details.
+- Items purchased.
+- Shipping details if physical.
+- Invoice.
+- Refund/cancel actions.
+- Order timeline.
+
+7.10 Patrons
+Purpose:
+Manage customer accounts.
+
+Table columns:
+- Name.
+- Email.
+- Status.
+- Role.
+- Active loans.
+- Holds.
+- Purchases.
+- Last activity.
+- Actions.
+
+Actions:
+- View profile.
+- Edit role.
+- Ban.
+- Unban.
+- View activity.
+
+7.11 Patron Detail
+Sections:
+- Profile.
+- Reading history.
+- Borrowing history.
+- Holds.
+- Wishlist.
+- Purchase history.
+- Activity logs.
+
+7.12 Reviews
+Purpose:
+Manage customer reviews and ratings.
+
+Tabs:
+- Pending.
+- Approved.
+- Rejected.
+- Reported.
+
+Actions:
+- Approve.
+- Reject.
+- Delete.
+- View book.
+- View patron.
+
+7.13 Content Management
+Purpose:
+Manage homepage and editorial content.
+
+Modules:
+- Homepage banners.
+- Featured books.
+- Blog/news.
+- On-sale collections.
+- Staff picks.
+
+Actions:
+- Add content.
+- Edit.
+- Publish.
+- Unpublish.
+- Delete.
+
+7.14 Reports & Analytics
+Purpose:
+Generate operational and business reports.
+
+Reports:
+- Catalogue statistics.
+- Sales revenue.
+- Borrowing trends.
+- Weekly reports.
+- Monthly reports.
+
+Export options:
+- PDF.
+- Excel.
+
+7.15 Notifications
+Purpose:
+Manage and view system notifications.
+
+Notification types:
+- Due-date reminders.
+- New arrivals.
+- Order updates.
+- Promotions.
+- Abandoned cart emails.
+
+7.16 Settings
+Purpose:
+Manage platform-level configurations.
+
+Settings:
+- Roles and permissions.
+- Currency.
+- Languages.
+- Payment providers.
+- Email settings.
+- Push notification settings.
+- Catalogue settings.
+- Lending rules.
+
+7.17 Activity Logs
+Purpose:
+Track admin and user activity.
+
+Filters:
+- User.
+- Role.
+- Action type.
+- Date.
+- Module.
+
+================================================================================
+8. ADMIN DASHBOARD USER FLOWS
+================================================================================
+
+Flow 1 — Add a Book:
+- Admin opens Catalogue.
+- Clicks Add Book.
+- Completes required metadata.
+- Uploads cover.
+- Sets availability.
+- Adds pricing and lending settings.
+- Saves as draft or publishes.
+- System confirms success.
+
+Flow 2 — Bulk Import Books:
+- Admin opens Catalogue.
+- Clicks Bulk Import.
+- Uploads CSV/Excel.
+- System validates file.
+- Admin maps fields.
+- System shows errors if any.
+- Admin confirms import.
+- Books are imported and indexed.
+
+Flow 3 — Refund an Order:
+- Finance user opens Orders.
+- Searches order.
+- Opens order detail.
+- Clicks Refund.
+- Confirms refund.
+- System updates order status.
+- Invoice/payment record updates.
+
+Flow 4 — Ban a Patron:
+- Admin opens Patrons.
+- Searches patron.
+- Opens patron profile.
+- Clicks Ban.
+- Confirms action.
+- Patron status becomes banned.
+
+Flow 5 — Generate Monthly Report:
+- Admin opens Reports.
+- Selects Monthly Report.
+- Chooses date range.
+- Clicks Generate.
+- System displays report.
+- Admin exports PDF or Excel.
+
+================================================================================
+9. STATES AND EDGE CASES
+================================================================================
+
+- No records found.
+- Empty catalogue.
+- Import validation failed.
+- Duplicate ISBN.
+- Missing required fields.
+- Payment refund failed.
+- User lacks permission.
+- Session expired.
+- Server error.
+- Report generation failed.
+- Search service unavailable.
+- Large dataset loading.
+- Bulk action partially completed.
+
+================================================================================
+10. CLAUDE DESIGN GENERATION PROMPT
+================================================================================
+
+Create a polished, production-ready Admin Dashboard UI for Lexis Loft Library.
+
+Design an internal dashboard for library staff and administrators to manage a 65,000+ book catalogue, inventory, digital lending, holds, waitlists, eCommerce orders, refunds, patrons, reviews, homepage banners, featured books, blog/news content, reports, notifications, settings, and activity logs.
+
+Use a professional, clean, productivity-focused dashboard design with a navy sidebar, white workspace, clear KPI cards, dense but readable tables, filters, bulk actions, drawers, modals, status badges, and export actions.
+
+Generate screens for:
+- Admin Login
+- Dashboard Home
+- Catalogue Management
+- Add/Edit Book
+- Bulk Import Books
+- Inventory Management
+- Lending & Holds
+- Orders
+- Order Detail
+- Patrons
+- Patron Detail
+- Reviews
+- Content Management
+- Reports & Analytics
+- Notifications
+- Settings
+- Activity Logs
+
+Include:
+- Sidebar navigation
+- Top bar with search and notifications
+- Role-based access behavior
+- Tables with filters, sorting, pagination, and bulk actions
+- Add/edit forms
+- Import validation screens
+- Order refund/cancel/fulfillment flows
+- Report export to PDF/Excel
+- Empty, loading, error, permission denied, and success states
+- Responsive desktop/tablet layout
+- WCAG 2.1 AA accessibility
